@@ -1,0 +1,46 @@
+.rightbar-container {
+  @apply space-y-6;
+}
+
+/* Card wrapper */
+.right-card {
+  @apply bg-white rounded-2xl shadow-md p-5 border border-gray-100;
+}
+
+/* Trending item */
+.trend-item {
+  @apply flex items-center justify-between py-2;
+}
+
+.trend-title {
+  @apply font-medium text-sm;
+}
+
+.badge {
+  @apply bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded-lg;
+}
+
+/* Follow section */
+.follow-row {
+  @apply flex items-center gap-3;
+}
+
+.follow-img {
+  @apply h-10 w-10 rounded-full;
+}
+
+.follow-name {
+  @apply text-sm font-medium;
+}
+
+.follow-btn {
+  @apply px-3 py-1.5 text-sm rounded-lg border transition-colors;
+}
+
+.following {
+  @apply bg-gray-100 text-gray-700 border-gray-200;
+}
+
+.not-following {
+  @apply bg-blue-600 text-white border-blue-600 hover:bg-blue-700;
+}

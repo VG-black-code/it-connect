@@ -1,0 +1,27 @@
+.feed-container {
+  @apply flex-1 space-y-6;
+}
+
+/* Post card */
+.post-card {
+  @apply bg-white shadow-md rounded-2xl p-4 border border-gray-100;
+}
+
+/* User row */
+.post-user {
+  @apply flex items-center mb-3;
+}
+
+.post-user-img {
+  @apply w-10 h-10 rounded-full mr-3 object-cover border border-gray-200;
+}
+
+/* Image / video */
+.post-media {
+  @apply rounded-lg w-full object-cover mt-3;
+}
+
+/* Caption */
+.post-caption {
+  @apply text-gray-700 text-sm mt-2;
+}

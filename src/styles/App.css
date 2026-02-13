@@ -1,0 +1,14 @@
+.app-container {
+  background-color: #f5f6fa;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-layout {
+  display: flex;
+  width: 90%;
+  margin: 20px auto;
+  gap: 20px;
+}
